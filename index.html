@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+
+<style>
+
+body{
+width:1920px;
+height:1080px;
+margin:0;
+background:#011B3A;
+font-family:Pretendard;
+overflow:hidden;
+}
+
+.title{
+
+position:absolute;
+
+left:80px;
+top:70px;
+
+color:white;
+
+font-size:72px;
+font-weight:800;
+}
+
+.sub{
+
+position:absolute;
+
+left:85px;
+top:165px;
+
+color:#19B5FF;
+
+font-size:20px;
+
+letter-spacing:6px;
+}
+
+.grid{
+
+position:absolute;
+
+left:120px;
+top:280px;
+
+width:1680px;
+
+display:grid;
+
+grid-template-columns:1fr 1fr 1fr;
+
+gap:40px;
+}
+
+.card{
+
+height:220px;
+
+background:rgba(255,255,255,.03);
+
+border:1px solid rgba(25,181,255,.15);
+
+border-radius:28px;
+
+padding:36px;
+}
+
+.keyword{
+
+color:white;
+
+font-size:30px;
+
+font-weight:800;
+
+margin-bottom:18px;
+}
+
+.desc{
+
+color:#C7D3E0;
+
+font-size:24px;
+
+line-height:1.6;
+}
+
+.gpt{
+
+border:2px solid #19B5FF;
+
+box-shadow:0 0 40px rgba(25,181,255,.15);
+}
+
+.gpt .keyword{
+
+color:#19B5FF;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="title">
+AI 역사 핵심 용어
+</div>
+
+<div class="sub">
+KEYWORDS YOU SHOULD REMEMBER
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="keyword">PERCEPTRON</div>
+<div class="desc">
+인간의 뉴런을 모방한<br>
+최초의 인공신경망
+</div>
+</div>
+
+<div class="card">
+<div class="keyword">ACTIVATION</div>
+<div class="desc">
+정보를 다음 단계로<br>
+보낼지 결정하는 장치
+</div>
+</div>
+
+<div class="card">
+<div class="keyword">MLP</div>
+<div class="desc">
+퍼셉트론을 여러 층으로 쌓은<br>
+다층 신경망 구조
+</div>
+</div>
+
+<div class="card">
+<div class="keyword">BACKPROPAGATION</div>
+<div class="desc">
+오답의 원인을 거꾸로 추적해<br>
+가중치를 수정하는 학습법
+</div>
+</div>
+
+<div class="card">
+<div class="keyword">GPU</div>
+<div class="desc">
+딥러닝을 가능하게 만든<br>
+고속 병렬 연산 장치
+</div>
+</div>
+
+<div class="card gpt">
+<div class="keyword">GPT</div>
+<div class="desc">
+Generative<br>
+Pre-trained<br>
+Transformer
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
